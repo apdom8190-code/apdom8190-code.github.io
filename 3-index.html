@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مصطفى عبده | استشارات وحلول الخرائط</title>
+<meta name="description" content="أخصائي سيو محلي وملفات Google Business Profile — تهيئة الملفات ومعالجة مشكلاتها في مصر والسعودية بعمل موثّق، وجلسة تشخيص قبل أي شغل.">
+<meta name="theme-color" content="#12233F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مصطفى عبده — استشارات وحلول الخرائط">
+<meta property="og:title" content="مصطفى عبده | استشارات وحلول الخرائط">
+<meta property="og:description" content="ملفك على الخرائط… بيتلاقى ولا تايه؟ جلسة تشخيص واحدة تحدد المشكلة الحقيقية، وشغل موثّق بلا وعود غير مقيسة.">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://mostafa-apdo.netlify.app/">
+<link rel="canonical" href="https://mostafa-apdo.netlify.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312233F'/%3E%3Cpath d='M32 12c-7.7 0-14 6.3-14 14 0 10.5 14 26 14 26s14-15.5 14-26c0-7.7-6.3-14-14-14z' fill='%23F4EFE6'/%3E%3Cpath d='M25 26.5l4.6 4.6L39.5 21' fill='none' stroke='%23C9A227' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--navy:#12233F;--navy-d:#0C182B;--navy-l:#1B3157;
+--gold:#C9A227;--gold-l:#E3CB84;--gold-bg:#F7F1DF;
+--cream:#F4EFE6;--paper:#FFFFFF;
+--ink:#12233F;--body:#33405A;--muted:#5F6B80;
+--line:rgba(18,35,63,.14);--line-soft:rgba(18,35,63,.08);
+--shadow:0 10px 30px rgba(18,35,63,.08);
+--r:16px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Alexandria',system-ui,sans-serif;background:var(--cream);color:var(--body);line-height:1.95;font-size:17px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{color:var(--ink);line-height:1.45;font-weight:700}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* ---------- header ---------- */
+.head{position:sticky;top:0;z-index:60;background:rgba(18,35,63,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,162,39,.35)}
+.head-in{display:flex;align-items:center;gap:18px;min-height:74px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{display:block;font-size:18px;font-weight:700;letter-spacing:.2px;color:#fff}
+.brand span{display:block;font-size:11.5px;color:var(--gold-l);letter-spacing:.6px;font-weight:400;margin-top:-4px}
+.nav{display:flex;gap:6px;margin-inline-start:auto}
+.nav a{color:#E9E2D4;font-size:14.5px;padding:8px 12px;border-radius:10px;transition:.2s}
+.nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+.head-cta{background:var(--gold);color:var(--navy);font-size:14px;font-weight:600;padding:10px 18px;border-radius:999px;transition:.2s}
+.head-cta:hover{background:var(--gold-l)}
+.burger{display:none;margin-inline-start:auto;background:none;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:10px;padding:6px 11px;font-size:18px;cursor:pointer}
+@media(max-width:900px){
+.nav{position:fixed;inset:74px 0 auto 0;flex-direction:column;background:var(--navy-d);padding:14px 5vw 22px;gap:2px;display:none;border-bottom:1px solid rgba(201,162,39,.3)}
+.nav.open{display:flex}
+.nav a{padding:12px 6px;font-size:16px}
+.burger{display:block}
+.head-cta{display:none}
+}
+/* ---------- shared ---------- */
+section{padding:76px 0;scroll-margin-top:86px}
+@media(max-width:640px){section{padding:54px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:600;letter-spacing:1.4px;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);display:block}
+h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;margin-bottom:12px}
+.lead{font-size:17.5px;color:var(--muted);max-width:62ch;margin-bottom:34px}
+.on-dark h2,.on-dark h3{color:#fff}
+.on-dark .lead{color:#C9D2E0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:15.5px;border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold-l);transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(244,239,230,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-l)}
+.card{background:var(--paper);border:1px solid var(--line-soft);border-radius:var(--r);box-shadow:var(--shadow)}
+.tick{width:19px;height:19px;flex:none;margin-top:8px}
+.tick path{stroke:var(--gold);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.cross path{stroke:#B0453B}
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy-d) 100%);color:#fff;padding:70px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset-inline-start:-140px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.18),transparent 65%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:center;position:relative;z-index:1}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:22px}.hero{padding-top:44px}.hero-mark svg{width:min(180px,46vw)}.hero-mark{order:-1}}
+.hero h1{color:#fff;font-size:clamp(29px,4.6vw,46px);font-weight:800;line-height:1.35;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--gold-l)}
+.hero p{color:#CBD4E2;font-size:17.5px;max-width:56ch;margin-bottom:28px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:10px}
+.hero-note{font-size:13px;color:#93A1B8;margin-top:14px}
+.hero-mark{display:flex;justify-content:center;align-items:center}
+.hero-mark svg{width:min(320px,68vw);height:auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.35))}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.14);border-top:1px solid rgba(201,162,39,.35);margin-top:54px}
+@media(max-width:760px){.proof{grid-template-columns:1fr;margin-top:36px}}
+.proof div{background:var(--navy-d);padding:20px 22px;display:flex;gap:12px;align-items:flex-start}
+.proof b{color:#fff;font-weight:600;font-size:15px;display:block}
+.proof small{color:#94A2B8;font-size:12.5px;display:block;line-height:1.7}
+/* ---------- cases ---------- */
+.pick-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:30px}
+@media(max-width:1000px){.pick-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:680px){.pick-grid{grid-template-columns:1fr 1fr;gap:10px}}
+.pick-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 18px;cursor:pointer;transition:.18s;text-align:start;font-family:inherit;position:relative}
+.pick-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 8px 22px rgba(18,35,63,.09)}
+.pick-card.sel{border-color:var(--gold);background:var(--gold-bg);box-shadow:0 0 0 2px rgba(201,162,39,.35) inset}
+.pick-card .num{font-size:13px;font-weight:700;color:var(--gold);display:block;margin-bottom:6px}
+.pick-card h3{font-size:16.5px;margin-bottom:6px}
+.pick-card p{font-size:13.5px;color:var(--muted);line-height:1.8}
+.order-card{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:28px}
+@media(max-width:800px){.order-card{grid-template-columns:1fr;padding:20px}}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13.5px;font-weight:600;color:var(--ink);margin-bottom:7px}
+.field input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:14.5px;background:#FDFCF9;color:var(--ink)}
+.field input:focus{outline:2px solid rgba(201,162,39,.45);border-color:var(--gold)}
+.issue-line{font-size:13.5px;color:var(--muted);background:var(--cream);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.issue-line b{color:var(--ink)}
+.draft{background:var(--navy);color:#E8EDF5;border-radius:12px;padding:18px;font-size:13.5px;line-height:1.95;white-space:pre-wrap;min-height:150px;border:1px solid rgba(201,162,39,.3)}
+.order-side h3{font-size:16px;margin-bottom:10px}
+.order-side p{font-size:13px;color:var(--muted);line-height:1.85;margin-top:12px}
+#wa-send.disabled{opacity:.45;pointer-events:none}
+/* ---------- who ---------- */
+.who{background:var(--navy);color:#fff;position:relative}
+.who .card-quote{background:var(--navy-l);border:1px solid rgba(201,162,39,.28);border-radius:var(--r);padding:34px}
+@media(max-width:640px){.who .card-quote{padding:22px}}
+.who p.big{font-size:clamp(19px,2.4vw,24px);color:#fff;font-weight:500;line-height:1.75;margin-bottom:22px}
+.who p{color:#C9D2E0;margin-bottom:18px}
+.who .kicker{color:var(--gold-l);font-weight:600;font-size:14px;letter-spacing:.4px;margin-bottom:8px}
+.who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+@media(max-width:800px){.who-grid{grid-template-columns:1fr}}
+.who-grid div{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:18px}
+.who-grid b{color:#fff;display:block;font-size:15px;margin-bottom:6px}
+.who-grid span{color:#A9B6C9;font-size:13.5px;line-height:1.8}
+/* ---------- risk ---------- */
+.risk .risk-card{background:var(--paper);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:14px;padding:30px;box-shadow:var(--shadow)}
+@media(max-width:640px){.risk .risk-card{padding:22px}}
+.risk p{font-size:16.5px;color:var(--body);margin-bottom:16px}
+.risk .plain{border-top:1px dashed var(--line);padding-top:16px;font-size:15px;color:var(--ink);font-weight:500}
+.risk .cta-row{text-align:start;margin:18px 0 22px}
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:760px){.svc-grid{grid-template-columns:1fr}}
+.svc{background:var(--paper);border:1px solid var(--line-soft);border-radius:var(--r);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.svc .n{font-size:13px;color:var(--gold);font-weight:700;margin-bottom:10px}
+.svc h3{font-size:19px;margin-bottom:10px}
+.svc p{font-size:14.5px;color:var(--muted);line-height:1.9}
+.svc .deliv{margin-top:auto;padding-top:16px;border-top:1px solid var(--line-soft);font-size:14px;color:var(--ink);display:flex;gap:9px;align-items:flex-start;font-weight:500}
+/* ---------- diagnosis ---------- */
+.diag{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+@media(max-width:760px){.diag{grid-template-columns:1fr}}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px}
+.panel h4{font-size:16px;margin-bottom:14px;display:flex;align-items:center;gap:9px}
+.panel ul{list-style:none}
+.panel li{display:flex;gap:10px;font-size:14.5px;padding:7px 0;color:var(--body);line-height:1.8}
+.panel.no{background:#FBF7F3}
+.sheet-line{background:var(--gold-bg);border:1px solid rgba(201,162,39,.4);border-radius:12px;padding:16px 20px;font-size:14.5px;color:var(--ink);margin-top:18px}
+/* ---------- before / after ---------- */
+.ba{width:100%;border-collapse:separate;border-spacing:0;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.ba th,.ba td{padding:16px 18px;text-align:start;font-size:14.5px;vertical-align:top;border-bottom:1px solid var(--line-soft)}
+.ba thead th{background:var(--navy);color:#fff;font-weight:600;font-size:13.5px;letter-spacing:.3px}
+.ba tbody tr:last-child td{border-bottom:none}
+.ba td.name{font-weight:600;color:var(--ink)}
+.ba .before{color:var(--muted)}
+.ba .after{color:var(--body)}
+.pill{display:inline-block;font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.pill.done{background:rgba(201,162,39,.16);color:#8A6D0B;border:1px solid rgba(201,162,39,.45)}
+.pill.live{background:rgba(18,35,63,.08);color:var(--navy);border:1px solid var(--line)}
+.ba-note{font-size:13.5px;color:var(--muted);margin-top:14px}
+@media(max-width:720px){.ba thead{display:none}.ba,.ba tbody,.ba tr,.ba td{display:block;width:100%}.ba tr{border-bottom:1px solid var(--line);padding:6px 0}.ba td{border:none;padding:8px 16px}.ba td::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--gold);font-weight:700;margin-bottom:3px}}
+/* ---------- guarantee ---------- */
+.guar{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){.guar{grid-template-columns:1fr}}
+.guar .panel h4{font-size:17px}
+.guar .panel.yes{border-top:3px solid var(--gold)}
+.guar .panel.no{border-top:3px solid #B0453B}
+.guar-line{margin-top:20px;background:var(--navy);color:#E8EDF5;border-radius:12px;padding:18px 22px;font-size:15px;border-inline-start:4px solid var(--gold)}
+/* ---------- pricing ---------- */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:860px){.price-grid{grid-template-columns:1fr}}
+.price{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.price .term{font-size:12px;font-weight:600;color:var(--gold);letter-spacing:.5px;margin-bottom:10px}
+.price h3{font-size:18px;margin-bottom:14px}
+.price ul{list-style:none;margin-bottom:18px}
+.price li{display:flex;gap:9px;font-size:14px;padding:5px 0;color:var(--body);line-height:1.8}
+.price .set{margin-top:auto;border-top:1px dashed var(--line);padding-top:14px;font-size:13.5px;color:var(--muted)}
+.price .set b{color:var(--ink);display:block;font-size:14px;margin-bottom:2px}
+/* ---------- faq ---------- */
+.faq details{background:var(--paper);border:1px solid var(--line-soft);border-radius:12px;padding:0 20px;margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;color:var(--ink);font-size:15.5px;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1;font-weight:400}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 0 18px;font-size:14.5px;color:var(--muted);line-height:1.95;margin:0}
+/* ---------- work ---------- */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:860px){.work-grid{grid-template-columns:1fr}}
+.work{background:var(--paper);border:1px solid var(--line-soft);border-radius:var(--r);padding:24px;box-shadow:var(--shadow)}
+.work .top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.work h3{font-size:17px}
+.work ul{list-style:none;margin-top:12px}
+.work li{display:flex;gap:9px;font-size:13.8px;padding:4px 0;color:var(--muted);line-height:1.8}
+.work-note{font-size:13px;color:var(--muted);margin-top:16px}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+@media(max-width:860px){.rev-grid{grid-template-columns:1fr}}
+.rev{background:var(--paper);border:1px solid var(--line-soft);border-radius:var(--r);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.stars{color:var(--gold);letter-spacing:3px;font-size:15px;margin-bottom:10px}
+.rev q{font-size:14px;color:var(--body);line-height:1.95;quotes:"«" "»"}
+.rev .who-rev{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:16px}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold-l);display:grid;place-items:center;font-size:14px;font-weight:600;flex:none}
+.rev .who-rev b{display:block;font-size:13.5px;color:var(--ink);font-weight:600}
+.rev .who-rev span{display:block;font-size:11.5px;color:var(--muted)}
+.rev-link{display:inline-block;margin-top:20px;font-size:13.5px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:2px}
+/* ---------- contact ---------- */
+.contact{background:var(--navy);color:#fff}
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:22px}}
+.contact h2{color:#fff}
+.contact .lead{color:#C9D2E0}
+.c-list{list-style:none;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:var(--r);padding:8px 22px}
+.c-list li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px}
+.c-list li:last-child{border-bottom:none}
+.c-list span{color:#94A2B8;font-size:13px}
+.c-list b{color:#fff;font-weight:500;text-align:end}
+.c-list b a:hover{color:var(--gold-l)}
+.contact .box{background:rgba(255,255,255,.05);border:1px solid rgba(201,162,39,.3);border-radius:var(--r);padding:26px}
+.contact .box p{color:#C9D2E0;font-size:14.5px;margin-bottom:18px}
+/* ---------- footer ---------- */
+.foot{background:var(--navy-d);color:#8E9CB2;padding:34px 0 26px;border-top:1px solid rgba(201,162,39,.3)}
+.foot-in{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.foot p{font-size:12.5px}
+.sig{font-family:'Great Vibes',cursive;font-size:34px;color:var(--gold-l);line-height:1}
+.foot .top-link{font-size:12.5px;color:#C9D2E0}
+/* ---------- fab ---------- */
+.fab{position:fixed;inset-inline-start:18px;bottom:18px;z-index:70;display:inline-flex;align-items:center;gap:9px;background:#1FA855;color:#fff;font-weight:600;font-size:14px;padding:12px 18px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.28);font-family:inherit}
+.fab:hover{background:#188f47}
+.fab svg{width:20px;height:20px}
+@media(max-width:520px){.fab{font-size:13px;padding:11px 15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+@media(max-width:680px){
+body{font-size:16px;line-height:1.85}
+section{padding:44px 0}
+h2{font-size:23px;margin-bottom:10px}
+.lead{font-size:15.5px;margin-bottom:24px}
+.hero{padding:34px 0 0}
+.hero p{font-size:16px;margin-bottom:22px}
+.pick-card{padding:15px 13px}
+.pick-card h3{font-size:14.5px}
+.pick-card p{font-size:12.5px;line-height:1.7}
+.order-card{padding:16px;gap:16px}
+.draft{min-height:110px;padding:14px}
+.svc,.work,.rev,.price{padding:20px}
+.svc p,.work li,.rev q{font-size:13.5px}
+.panel{padding:18px}
+.panel li{font-size:13.8px;padding:5px 0}
+.ba td{padding:7px 14px}
+.faq details{padding:0 16px}
+.faq summary{padding:14px 0;font-size:14.5px}
+.faq details p{font-size:13.8px;padding-bottom:14px}
+.who .card-quote{padding:20px}
+.who p.big{font-size:18px;margin-bottom:16px}
+.who p{font-size:15px;margin-bottom:14px}
+.c-list li{padding:11px 0;font-size:13.8px}
+.contact .box{padding:20px}
+.stars{font-size:14px;margin-bottom:6px}
+.work-grid,.rev-grid,.price-grid,.svc-grid,.guar,.diag{gap:12px}
+}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">تخطَّ إلى المحتوى</a>
+<header class="head">
+  <div class="wrap head-in">
+    <a class="brand" href="#hero" aria-label="مصطفى عبده — استشارات وحلول الخرائط">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4C18.7 4 8 14.7 8 28c0 16.8 24 34 24 34s24-17.2 24-34C56 14.7 45.3 4 32 4z" fill="#F4EFE6"/><path d="M22 27.5l7 7L42.5 20" fill="none" stroke="#C9A227" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>مصطفى عبده</b><span>استشارات وحلول الخرائط</span></span>
+    </a>
+    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#cases">ما مشكلتك؟</a>
+      <a href="#services">الخدمات</a>
+      <a href="#diagnosis">جلسة التشخيص</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#work">الشغل</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <a class="head-cta" href="#cases">حدّد مشكلتك</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- 1) HERO -->
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>ملفك على الخرائط…<br>بيتلاقى <em>ولا تايه؟</em></h1>
+        <p>أنا مصطفى عبده، أخصائي سيو محلي وملفات جوجل التجارية. أهيّئ ملف نشاطك وأعالج مشكلاته بعمل موثّق ومراجعة دقيقة — من غير وعود بالصدارة أو نتائج غير مقيسة.</p>
+        <div class="hero-btns">
+          <a class="btn btn-gold" href="#contact">احجز جلسة تشخيص</a>
+          <a class="btn btn-ghost" href="#work">شوف الشغل</a>
+        </div>
+        <p class="hero-note">جلسة واحدة تخرج منها بورقة: المشكلة الحقيقية، اللي ينفع يتعمل، واللي مش مستاهل تصرف عليه.</p>
+      </div>
+      <div class="hero-mark">
+        <svg viewBox="0 0 64 84" role="img" aria-label="دبوس الخريطة بعلامة صح">
+          <defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE6D8"/></linearGradient></defs>
+          <path d="M32 2C16.5 2 4 14.5 4 30c0 20.5 28 52 28 52s28-31.5 28-52C60 14.5 47.5 2 32 2z" fill="url(#pg)"/>
+          <circle cx="32" cy="30" r="17" fill="none" stroke="#C9A227" stroke-width="1.4" opacity=".5"/>
+          <path d="M22 30l7.5 7.5L43 22" fill="none" stroke="#C9A227" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+    <div class="proof">
+      <div>
+        <svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+        <span><b>مكتب محاماة</b><small>ملف كان ظهوره بالاسم فقط — أُعيدت تهيئته، وتلقى تقييم ٥ نجوم بمراجعة مكتوبة.</small></span>
+      </div>
+      <div>
+        <svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+        <span><b>مكتب استقدام — نجران</b><small>هجوم احتيال منظم على الملف: بلاغات وطعون موثقة، وتقييم ٥ نجوم على مستقل.</small></span>
+      </div>
+      <div>
+        <svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+        <span><b>كل بلاغ بدليله</b><small>ملف أدلة وسجل بلاغات لكل حالة — تعرف بالظبط إيه اللي اترفع وإيه اللي مستني.</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2) PICK YOUR CASE -->
+<section id="cases">
+  <div class="wrap">
+    <span class="eyebrow">ابدأ من هنا</span>
+    <h2>ما المشكلة التي تواجه نشاطك؟</h2>
+    <p class="lead">اختر أقرب وصف لحالتك، وسنجهّز لك رسالة واتساب واضحة فيها المشكلة ورابط نشاطك — تراجعها وترسلها بنفسك.</p>
+    <div class="pick-grid" id="pick-grid">
+      <button class="pick-card" data-issue="تأسيس ملف جديد على خرائط جوجل" type="button">
+        <span class="num">١</span><h3>تأسيس ملف جديد</h3>
+        <p>لا يوجد ملف على الخرائط بعد، أو محتاج توثيق وتهيئة من الصفر.</p>
+      </button>
+      <button class="pick-card" data-issue="تحسين ملف موجود" type="button">
+        <span class="num">٢</span><h3>تحسين ملف موجود</h3>
+        <p>الملف موجود لكن بياناته ناقصة أو ظهوره أضعف من المنافسين.</p>
+      </button>
+      <button class="pick-card" data-issue="ملف معلّق أو مخالف" type="button">
+        <span class="num">٣</span><h3>ملف معلّق أو مخالف</h3>
+        <p>تعليق، رفض توثيق، أو تنبيه مخالفة يحتاج معالجة وطعن موثق.</p>
+      </button>
+      <button class="pick-card" data-issue="انتحال أو تقييمات وهمية" type="button">
+        <span class="num">٤</span><h3>انتحال أو تقييمات وهمية</h3>
+        <p>شخص يستخدم اسم نشاطك، أو محتوى مضلل يستهدف ملفك.</p>
+      </button>
+      <button class="pick-card" data-issue="تنظيم بيانات الفروع" type="button">
+        <span class="num">٥</span><h3>تنظيم بيانات الفروع</h3>
+        <p>فروع متعددة وبياناتها على الخرائط متضاربة أو غير مكتملة.</p>
+      </button>
+    </div>
+    <div class="card order-card" id="order-card">
+      <div>
+        <div class="issue-line">المشكلة: <b id="sel-issue">اختر بطاقة من الأعلى</b></div>
+        <div class="field">
+          <label for="biz-info">اسم نشاطك أو رابطه على خرائط جوجل (اختياري)</label>
+          <input id="biz-info" type="text" placeholder="مثال: مطعم النخيل — أو رابط الملف" autocomplete="off">
+        </div>
+        <a class="btn btn-gold" id="wa-send" href="#" aria-disabled="true">مراجعة الرسالة وإرسالها عبر واتساب ←</a>
+      </div>
+      <div class="order-side">
+        <h3>مسودة رسالتك</h3>
+        <div class="draft" id="msg-prev" aria-live="polite">ستظهر هنا مسودة رسالتك بعد اختيار المشكلة.</div>
+        <p>الرسالة تُفتح في واتساب على جهازك، تراجعها وترسلها بنفسك. وإن لم يفتح التطبيق، انسخ النص من المسودة وأرسله إلى <b>+20 103 467 0855</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3) WHO -->
+<section class="who on-dark" id="who">
+  <div class="wrap">
+    <span class="eyebrow">مين اللي بيشتغل على ملفك؟</span>
+    <h2>أنا. مش فريق، ومش متدرب بيتعلم على حساب ملفك.</h2>
+    <div class="card-quote" style="margin-top:24px">
+      <p class="big">«أنا اللي بفحص، أنا اللي بكتب، أنا اللي برفع البلاغ، وأنا اللي بردّ عليك.»</p>
+      <p>مفيش وسيط بينك وبين اللي شغال على ملفك، ومفيش حد بيجرّب على حسابك. اللي بتقوله لي بيوصل للي بينفّذ في نفس اليوم.</p>
+      <p>وكل أسبوع بيوصلك شيت واحد: إيه اللي اتعمل، إيه اللي مستني، وإيه اللي جاي. تفتحه في دقيقة وتعرف ملفك واقف فين.</p>
+      <p class="kicker">مفيش عقد طويل. بتكمل طول ما الشغل ماشي.</p>
+    </div>
+    <div class="who-grid">
+      <div><b>متابعة أسبوعية مكتوبة</b><span>شيت واحد كل أسبوع، بنفس الشكل، تقدر ترجع له في أي وقت.</span></div>
+      <div><b>تنفيذ على سياسات جوجل</b><span>كل تعديل وكل بلاغ وفق سياسات المنصة الرسمية — مش اجتهاد شخصي.</span></div>
+      <div><b>تعامل مباشر</b><span>بتتكلم مع اللي بينفّذ، مش مع خدمة عملاء ولا وسيط.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4) RISK -->
+<section class="risk" id="risk">
+  <div class="wrap">
+    <span class="eyebrow">خطر بيسحب منك كل يوم</span>
+    <h2>ملف منتحل بيسرق منك مكالمات كل يوم</h2>
+    <div class="risk-card">
+      <p>لما حد يفتح ملف باسم نشاطك برقم تاني، العميل بيتصل بيه مش بيك. ولما تقييم كاذب ينزل، العميل بيقرا ويمشي. الخسارة مش في السمعة بس، في المكالمات اللي مش بتوصلك.</p>
+      <div class="cta-row"><a class="btn btn-navy" href="#cases">عندك شك؟ ابعتلي اسم النشاط وأقولك رأيي بصراحة</a></div>
+      <p class="plain">بشتغل على البلاغات والطعون الموثقة. فك التعليق بحاله مش بوعدك بيه.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5) SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">الخدمات</span>
+    <h2>أربع خدمات — وتسليم واضح لكل واحدة</h2>
+    <p class="lead">كل خدمة بتسليمات مكتوبة، تعرف منها ماذا دفعت وماذا استلمت.</p>
+    <div class="svc-grid">
+      <article class="svc">
+        <span class="n">١</span>
+        <h3>التأسيس والتهيئة</h3>
+        <p>إنشاء وتوثيق ملف Google Business Profile، اختيار الفئات الصحيحة، وضبط البيانات والخدمات والكلمات المحلية بما يطابق نشاطك الفعلي.</p>
+        <div class="deliv"><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>تستلم: ملف مكتمل البيانات، وملخص بما تم تنفيذه.</span></div>
+      </article>
+      <article class="svc">
+        <span class="n">٢</span>
+        <h3>فحص مشكلات الظهور</h3>
+        <p>تقرير فحص شامل يكشف أسباب ضعف الظهور وفجوات المنافسين في الكلمات والتقييمات، ويحدد فرص التحسين الواقعية.</p>
+        <div class="deliv"><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>تستلم: تقرير مكتوب بفرص تحسين قابلة للتنفيذ.</span></div>
+      </article>
+      <article class="svc">
+        <span class="n">٣</span>
+        <h3>معالجة الانتحال والبلاغات</h3>
+        <p>توثيق الملفات المنتحلة والمحتوى الوهمي بالأدلة، ورفع بلاغات وطعون رسمية وفق سياسات جوجل — والقرار النهائي للمنصة.</p>
+        <div class="deliv"><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>تستلم: ملف أدلة، وسجل بالبلاغات المرفوعة ومتابعتها.</span></div>
+      </article>
+      <article class="svc">
+        <span class="n">٤</span>
+        <h3>إدارة المحتوى والتقييمات</h3>
+        <p>جدولة المنشورات، تحسين الصور، وصياغة ردود احترافية على التقييمات تعزز ثقة العملاء في ملفك.</p>
+        <div class="deliv"><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>تستلم: خطة محتوى وردود جاهزة للنشر.</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 6) DIAGNOSIS -->
+<section id="diagnosis" style="background:#FBF8F2">
+  <div class="wrap">
+    <span class="eyebrow">قبل أي شغل</span>
+    <h2>نبدأ بجلسة تشخيص، مش بعرض سعر على العميان</h2>
+    <p class="lead">قبل أي شغل، جلسة واحدة نراجع فيها ملفك ومنافسيك، وتطلع منها ورقة: المشكلة الحقيقية، اللي ينفع يتعمل، واللي مش مستاهل تصرف عليه. وكل شغل بيتكتب في الأول: ما يشمله وما لا يشمله.</p>
+    <div class="diag">
+      <div class="panel">
+        <h4><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg> ما تشمله الجلسة</h4>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>مراجعة ملفك الحالي وملفات المنافسين.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>خطة مكتوبة بخطوات وتسليمات واضحة.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>متابعة أسبوعية مكتوبة طول مدة الشغل.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>دليل على كل بلاغ: إيه اللي اترفع وإيه اللي اترد عليه.</li>
+        </ul>
+      </div>
+      <div class="panel no">
+        <h4><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg> وما لا تشمله</h4>
+        <ul>
+          <li><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>تصميم موقع أو متجر إلكتروني.</li>
+          <li><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>إدارة إعلانات ممولة أو حملات على السوشيال.</li>
+          <li><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>شغل خارج خرائط جوجل وملف النشاط.</li>
+          <li><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>ردود على عملائك بالنيابة عنك، إلا لو اتفقنا على ذلك صراحة.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sheet-line">خروج الجلسة: ورقة واحدة فيها المشكلة الحقيقية، واللي ينفع يتعمل، واللي مش مستاهل تصرف عليه — تقدر تنفّذها معايا أو لوحدك.</div>
+  </div>
+</section>
+
+<!-- 7) BEFORE / AFTER -->
+<section id="beforeafter">
+  <div class="wrap">
+    <span class="eyebrow">قبل وبعد</span>
+    <h2>قبل وبعد — من ملفات حقيقية</h2>
+    <p class="lead">ثلاث حالات من الشغل الفعلي. الأسماء مجهولة، والحالة مكتوبة كما هي.</p>
+    <table class="ba">
+      <thead>
+        <tr><th>المشروع</th><th>قبل</th><th>بعد</th><th>الوضع</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="name" data-l="المشروع">مكتب محاماة</td>
+          <td class="before" data-l="قبل">بيتلاقى بالاسم بس.</td>
+          <td class="after" data-l="بعد">بيانات وخدمات وفئات صح، وصور ومنشورات بدأت.</td>
+          <td data-l="الوضع"><span class="pill done">منفّذ</span></td>
+        </tr>
+        <tr>
+          <td class="name" data-l="المشروع">مكتب استقدام — نجران</td>
+          <td class="before" data-l="قبل">هجوم صور مولّدة ورقم مجهول على الملف.</td>
+          <td class="after" data-l="بعد">بلاغات وطعون موثقة + تهيئة أساسية للأقسام والخدمات.</td>
+          <td data-l="الوضع"><span class="pill done">منفّذ</span></td>
+        </tr>
+        <tr>
+          <td class="name" data-l="المشروع">نشاط بـ٣ فروع</td>
+          <td class="before" data-l="قبل">ملفات أصلية بلا وصف وخدمات + ملفات منتحلة.</td>
+          <td class="after" data-l="بعد">تهيئة شاملة للفروع ومعالجة الانتحال.</td>
+          <td data-l="الوضع"><span class="pill live">جاري</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="ba-note">مفيش أرقام زيارات أو مكالمات، لأن مفيش قياس موثق لسه. لما يتوفر، يتحط بصورته.</p>
+  </div>
+</section>
+
+<!-- 8) GUARANTEE -->
+<section id="guarantee" style="background:#FBF8F2">
+  <div class="wrap">
+    <span class="eyebrow">بصراحة</span>
+    <h2>اللي بضمنه واللي مش بضمنه</h2>
+    <p class="lead">الصدق هنا مش لطف، ده اللي بيخليك تعرف بالظبط أنت بتدفع في إيه.</p>
+    <div class="guar">
+      <div class="panel yes">
+        <h4><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg> بضمنه</h4>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>تسليم مكتوب لكل خطوة، تشوفه وقت ما تحب.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>شغل وفق سياسات جوجل الرسمية.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>رد عليك في مدة متفق عليها مقدمًا.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>دليل على كل بلاغ: إيه اللي اترفع وإيه اللي اترد عليه.</li>
+        </ul>
+      </div>
+      <div class="panel no">
+        <h4><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg> مش بضمنه</h4>
+        <ul>
+          <li><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>حذف ملف منتحل — القرار النهائي لجوجل.</li>
+          <li><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>فك تعليق ملف.</li>
+          <li><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>المركز الأول على الخرائط.</li>
+          <li><svg class="tick cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>عدد مكالمات أو زيارات محدد، أو مدة محددة للنتيجة.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="guar-line">اللي بيوعدك بحذف مضمون أو مركز أول بيبيعك وهم — ومش هتلاقيه بيكتب ده على صفحته.</p>
+  </div>
+</section>
+
+<!-- 9) PRICING -->
+<section id="pricing">
+  <div class="wrap">
+    <span class="eyebrow">الأسعار</span>
+    <h2>الأسعار قبل ما تسأل</h2>
+    <p class="lead">ثلاث باقات، وكل باقة مكتوب فيها اللي بتشمله ومدة الشغل. السعر بيتحدد بعد جلسة التشخيص، لأن الحالة بتفرق.</p>
+    <div class="price-grid">
+      <article class="price">
+        <span class="term">مرة واحدة</span>
+        <h3>تأسيس وتهيئة</h3>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>إنشاء الملف وتوثيقه</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>الفئات والبيانات والخدمات</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>الكلمات المحلية والصور الأولى</li>
+        </ul>
+        <div class="set"><b>المدة</b>حسب حجم النشاط — تُكتب في العرض قبل البدء.</div>
+      </article>
+      <article class="price">
+        <span class="term">شهري</span>
+        <h3>إدارة شهرية</h3>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>منشورات وصور مجدولة</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>ردود على التقييمات</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>متابعة أسبوعية مكتوبة</li>
+        </ul>
+        <div class="set"><b>المدة</b>شهرية، بتكمل طول ما الشغل ماشي — مفيش عقد طويل.</div>
+      </article>
+      <article class="price">
+        <span class="term">لكل حالة</span>
+        <h3>بلاغات وطعون</h3>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>توثيق الملف المنتحل بالأدلة</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>رفع البلاغات والطعون الرسمية</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>سجل متابعة لكل بلاغ</li>
+        </ul>
+        <div class="set"><b>المدة</b>حتى رد جوجل — والمدة مش في إيدي، والرد بيوصلك أول بأول.</div>
+      </article>
+    </div>
+    <p class="ba-note">السعر يتحدد بعد جلسة التشخيص، وبيتكتب في العرض قبل أي شغل.</p>
+  </div>
+</section>
+
+<!-- 10) FAQ -->
+<section class="faq" id="faq" style="background:#FBF8F2">
+  <div class="wrap">
+    <span class="eyebrow">أسئلة بتتكرر</span>
+    <h2>الأسئلة قبل ما تسأل</h2>
+    <p class="lead">خمس إجابات تغنيك عن مكالمة نص ساعة.</p>
+    <details>
+      <summary>بيشتغل إزاي من الأول لآخره؟</summary>
+      <p>أربع خطوات: نفهم الحالة ونراجع ملفك ← نراجع الأدلة ونفحص البيانات والمخالفات ← نتفق على النطاق والتسليمات قبل التنفيذ ← ننفّذ ونتابع بتقرير مكتوب لحد ما الملف يستقر.</p>
+    </details>
+    <details>
+      <summary>بتشتغل في مصر والسعودية؟</summary>
+      <p>نعم، عن بُعد في البلدين. كل الشغل على الملف والبلاغات بيتم أونلاين، والمراجعة والتسليم مكتوب.</p>
+    </details>
+    <details>
+      <summary>الدفع إزاي؟</summary>
+      <p>بيتكتب في العرض قبل البدء، مع النطاق والتسليمات. مفيش دفع قبل ما تعرف بالظبط أنت بتدفع في إيه.</p>
+    </details>
+    <details>
+      <summary>الشغل بياخد وقت قد إيه؟</summary>
+      <p>التهيئة أسبوع تقريبًا حسب حجم النشاط. البلاغات مستنية رد جوجل، ومدة الرد مش في إيدي — بس سجل المتابعة بيوصلك أول بأول.</p>
+    </details>
+    <details>
+      <summary>مين اللي مش مناسب ليّ؟</summary>
+      <p>اللي بيدور على ضمان حذف مضمون أو مركز أول، أو أرقام مكالمات موعود بها قبل القياس. اللي بيدور على شغل موثق خطوة بخطوة ويعرف فيه إيه اللي اتعمل وإيه اللي مستني، ده اللي بتلاقيه عندي.</p>
+    </details>
+  </div>
+</section>
+
+<!-- 11) WORK + REVIEWS -->
+<section id="work">
+  <div class="wrap">
+    <span class="eyebrow">من الشغل المنفّذ</span>
+    <h2>شغل حصل فعلًا — وحالة كل مشروع مكتوبة كما هي</h2>
+    <p class="lead">أسماء العملاء مجهولة حفاظًا على خصوصيتهم.</p>
+    <div class="work-grid">
+      <article class="work">
+        <div class="top"><h3>مكتب محاماة</h3><span class="pill done">منفّذ</span></div>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>إعادة تهيئة ملف كان ظهوره مقتصرًا على البحث بالاسم فقط.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>إضافة البيانات الأساسية والخدمات بدقة ووضوح.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>بدء تحديث الصور والمنشورات على الملف.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>تلقى العمل تقييم ٥ نجوم بمراجعة مكتوبة على ملف جوجل.</li>
+        </ul>
+      </article>
+      <article class="work">
+        <div class="top"><h3>مكتب استقدام — نجران، السعودية</h3><span class="pill done">منفّذ</span></div>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>معالجة هجوم احتيال منظم استهدف الملف بصور مولّدة ورقم مجهول.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>رفع بلاغات وطعون رسمية موثقة بالأدلة وفق سياسات جوجل.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>إعادة تهيئة أساسية للأقسام والكلمات المفتاحية والخدمات.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>تقييم ٥ نجوم من العميل على منصة مستقل عن هذا العمل.</li>
+        </ul>
+      </article>
+      <article class="work">
+        <div class="top"><h3>نشاط متعدد الفروع — ٣ فروع</h3><span class="pill live">جاري</span></div>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>معالجة ملفات منتحلة تستغل هوية النشاط.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>تهيئة شاملة لفروع كانت ملفاتها الأصلية بلا وصف أو خدمات.</li>
+          <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>العمل قيد التنفيذ — تُعرض نتائجه بعد اكتمالها وقياسها.</li>
+        </ul>
+      </article>
+    </div>
+    <p class="work-note">مبدأ واحد في الشغل: لا تُقال ولا تُنشر إلا معلومة مؤكدة — وكل تعديل أو بلاغ يُنفّذ وفق سياسات جوجل الرسمية.</p>
+  </div>
+</section>
+
+<section id="reviews" style="background:#FBF8F2">
+  <div class="wrap">
+    <span class="eyebrow">آراء العملاء</span>
+    <h2>تقييمات حقيقية بمصدرها</h2>
+    <p class="lead">مراجعات منشورة علنًا ويمكن التحقق منها مباشرة — بلا نسب نجاح ولا وعود.</p>
+    <div class="rev-grid">
+      <article class="rev">
+        <div class="stars" aria-label="خمس نجوم">★★★★★</div>
+        <q>تجربة ممتازة واحترافية عالية مع أستاذ مصطفى عبده. ساعدني بشكل كبير في ضبط وتهيئة الملف التجاري لمكتبي على خرائط جوجل، واختيار الفئات الصحيحة وتوضيح الخدمات القانونية بشكل دقيق. شخص خبير ومتابع جيد، وأنصح أي نشاط أو مكتب مهني بالتعامل معه لتحسين ظهوره الرقمي.</q>
+        <div class="who-rev"><span class="avatar">ح</span><span><b>الأستاذ حسام رفعت المحامي</b><span>مراجعة منشورة على ملف جوجل التجاري</span></span></div>
+      </article>
+      <article class="rev">
+        <div class="stars" aria-label="خمس نجوم">★★★★★</div>
+        <q>تقييم خمس نجوم كامل على ملف جوجل التجاري (بدون نص مكتوب).</q>
+        <div class="who-rev"><span class="avatar">م</span><span><b>محمود الحصري</b><span>مراجعة منشورة على ملف جوجل التجاري</span></span></div>
+      </article>
+      <article class="rev">
+        <div class="stars" aria-label="خمس نجوم">★★★★★</div>
+        <q>تقييم خمس نجوم من عميل مشروع مكتب الاستقدام في نجران، عن معالجة هجوم الاحتيال وإعادة تهيئة الملف.</q>
+        <div class="who-rev"><span class="avatar">م</span><span><b>تقييم على منصة مستقل</b><span>منصة عمل حر — حساب موثق الهوية</span></span></div>
+      </article>
+    </div>
+    <a class="rev-link" href="https://www.google.com/maps?cid=18373015094112460715" target="_blank" rel="noopener">تحقق من المراجعات على خرائط جوجل مباشرة ←</a>
+  </div>
+</section>
+
+<!-- 12) CONTACT -->
+<section class="contact on-dark" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">تواصل</span>
+    <h2>ابعتلي رابط ملفك</h2>
+    <p class="lead">أسرع طريقة: حدّد مشكلتك من الأعلى وابعت الرسالة الجاهزة — أو تواصل مباشرة بما يناسبك.</p>
+    <div class="contact-grid">
+      <div>
+        <ul class="c-list">
+          <li><span>الاسم</span><b>مصطفى عبده</b></li>
+          <li><span>التخصص</span><b>استشارات وحلول الخرائط</b></li>
+          <li><span>واتساب / هاتف</span><b><a href="tel:+201034670855" dir="ltr">+20 103 467 0855</a></b></li>
+          <li><span>البريد الإلكتروني</span><b><a href="mailto:apdom8190@gmail.com" dir="ltr">apdom8190@gmail.com</a></b></li>
+          <li><span>الموقع</span><b>الجيزة، مصر — متاح عن بُعد لمصر والسعودية</b></li>
+          <li><span>منصات العمل الحر</span><b>مستقل، خمسات، نفذلي، LinkedIn</b></li>
+        </ul>
+      </div>
+      <div class="box">
+        <p>اختيارك للمشكلة يجهّز رسالة فيها التفاصيل الأساسية، فتصلني حالتك واضحة من أول رسالة.</p>
+        <a class="btn btn-gold" href="#cases" style="margin-bottom:12px">حدّد مشكلتك وجهّز رسالتك ↑</a>
+        <a class="btn btn-ghost" href="https://wa.me/201034670855?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%D8%8C%20%D8%A3%D9%88%D8%AF%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D8%AD%D8%A7%D9%84%D8%A9%20%D9%86%D8%B4%D8%A7%D8%B7%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%AE%D8%B1%D8%A7%D8%A6%D8%B7%20%D8%AC%D9%88%D8%AC%D9%84" target="_blank" rel="noopener">فتح محادثة واتساب مباشرة</a>
+        <p style="margin:18px 0 0;font-size:13px">أو تعاقد معي عبر منصة <a href="https://mostaql.com/u/alyaseen10" target="_blank" rel="noopener" style="color:var(--gold-l);border-bottom:1px solid rgba(201,162,39,.5)">مستقل</a> ←<br>الردود والاستشارة الأولية مجانية لتحديد المشكلة — والاتفاق على النطاق يأتي قبل أي تنفيذ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div style="display:flex;align-items:center;gap:12px">
+      <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M32 4C18.7 4 8 14.7 8 28c0 16.8 24 34 24 34s24-17.2 24-34C56 14.7 45.3 4 32 4z" fill="#F4EFE6"/><path d="M22 27.5l7 7L42.5 20" fill="none" stroke="#C9A227" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <p>مصطفى عبده — استشارات وحلول الخرائط © <span id="yr">2026</span>. جميع الحقوق محفوظة.</p>
+    </div>
+    <div class="sig" aria-label="Mostafa Abdo">Mostafa Abdo</div>
+    <a class="top-link" href="#hero">العودة للأعلى ↑</a>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/201034670855" target="_blank" rel="noopener" aria-label="محادثة واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4c1.45.79 3.08 1.2 4.69 1.2 5.44 0 9.84-4.4 9.84-9.84S17.48 2 12.04 2zm5.7 13.9c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.44-.72-2.9-1.14-4.72-4.13-4.86-4.32-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.56-.35.75-.35.19 0 .38.01.55.01.18 0 .41-.07.64.49.24.58.81 1.98.88 2.12.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.33 1.44.28.14.44.12.61-.07.17-.19.71-.83.9-1.11.19-.28.38-.23.64-.14.26.1 1.65.78 1.94.92.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
+  واتساب
+</a>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  if(burger){burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o?'true':'false');});}
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
+  var yr=document.getElementById('yr'); if(yr){yr.textContent=new Date().getFullYear();}
+
+  var issue='';
+  var selIssue=document.getElementById('sel-issue');
+  var bizInput=document.getElementById('biz-info');
+  var msgPrev=document.getElementById('msg-prev');
+  var waSend=document.getElementById('wa-send');
+  var NL=String.fromCharCode(10);
+  function compose(){
+    if(!issue){return null;}
+    var biz=bizInput.value.trim();
+    return 'مرحباً أستاذ مصطفى،'+NL+'أحتاج مساعدة في: '+issue+'.'+(biz?NL+'نشاطي: '+biz:'')+NL+'أرجو التواصل لتحديد الخطوة المناسبة.';
+  }
+  function refresh(){
+    var msg=compose();
+    if(msg){
+      msgPrev.textContent=msg;
+      waSend.href='https://wa.me/201034670855?text='+encodeURIComponent(msg);
+      waSend.classList.remove('disabled');
+      waSend.setAttribute('aria-disabled','false');
+    } else {
+      msgPrev.textContent='ستظهر هنا مسودة رسالتك بعد اختيار المشكلة.';
+      waSend.removeAttribute('href');
+      waSend.classList.add('disabled');
+      waSend.setAttribute('aria-disabled','true');
+    }
+  }
+  document.querySelectorAll('.pick-card').forEach(function(card){
+    card.addEventListener('click',function(){
+      document.querySelectorAll('.pick-card').forEach(function(c){c.classList.remove('sel');c.setAttribute('aria-pressed','false');});
+      card.classList.add('sel'); card.setAttribute('aria-pressed','true');
+      issue=card.getAttribute('data-issue');
+      selIssue.textContent=issue;
+      refresh();
+      document.getElementById('order-card').scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  });
+  bizInput.addEventListener('input',refresh);
+  waSend.addEventListener('click',function(e){
+    if(!issue){e.preventDefault();document.getElementById('pick-grid').scrollIntoView({behavior:'smooth',block:'center'});}
+  });
+  refresh();
+})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"مصطفى عبده — استشارات وحلول الخرائط","url":"https://mostafa-apdo.netlify.app/","description":"استشارات سيو محلي وملفات Google Business Profile — تهيئة الملفات ومعالجة مشكلاتها في مصر والسعودية.","areaServed":["EG","SA"],"telephone":"+201034670855","email":"apdom8190@gmail.com","founder":{"@type":"Person","name":"مصطفى عبده"}}
+</script>
+</body>
+</html>
