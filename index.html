@@ -56,7 +56,8 @@ a{color:inherit;text-decoration:none}
 .brand{display:flex;align-items:center;gap:12px;color:var(--cream)}
 .brand svg{width:34px;height:34px;flex:none}
 .brand-logo{height:56px;width:auto;display:block}
-@media(max-width:640px){.brand-logo{height:46px}}
+.brand-logo-sm{display:none}
+@media(max-width:640px){.brand-logo{display:none}.brand-logo-sm{display:block;height:60px}}
 .brand b{display:block;font-size:18px;font-weight:700;letter-spacing:.2px;color:#fff}
 .brand span{display:block;font-size:11.5px;color:var(--gold-l);letter-spacing:.6px;font-weight:400;margin-top:-4px}
 .nav{display:flex;gap:6px;margin-inline-start:auto}
@@ -531,6 +532,7 @@ h2{font-size:23px;margin-bottom:10px}
   <div class="wrap head-in">
     <a class="brand" href="#hero" aria-label="مصطفى عبده — استشارات وحلول الخرائط">
       <img class="brand-logo" src="/logo-header.svg" width="1776" height="690" alt="مصطفى عبده — استشارات وحلول خرائط جوجل">
+      <img class="brand-logo brand-logo-sm" src="/logo-header-mobile.svg" width="1745" height="676" alt="مصطفى عبده">
     </a>
     <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false">☰</button>
     <nav class="nav" id="nav">
