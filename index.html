@@ -309,6 +309,25 @@ h2{font-size:23px;margin-bottom:10px}
 .fab .fab-t{display:none}
 .foot{padding-bottom:86px}
 }
+
+/* ---------- reviews ---------- */
+.rev-sum{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:var(--navy);color:#DDE4EE;border-radius:var(--r);padding:14px 20px;margin:0 0 22px;font-size:13.5px}
+.rev-sum b{color:#fff;font-weight:700}
+.rev-sum .dot{width:4px;height:4px;border-radius:50%;background:var(--gold);opacity:.85;flex:none}
+.rev-sum .stars{color:var(--gold-l);letter-spacing:2px;margin:0}
+.rev-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.src-badge{font-size:11.5px;font-weight:600;color:var(--gold-text);background:var(--gold-bg);border:1px solid rgba(201,162,39,.4);border-radius:999px;padding:2px 10px;line-height:1.8}
+.rev-note{font-size:14px;color:var(--body);line-height:1.9}
+.rev-src{display:inline-block;margin-top:14px;font-size:12.5px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:2px;align-self:flex-start}
+.rev-src:hover{color:var(--gold-text)}
+.rev-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+.rev-side{display:grid;gap:18px;grid-template-columns:1fr 1fr;grid-column:1/-1}
+.rev-feat{border-top:3px solid var(--gold);grid-column:1/-1}
+.rev-feat q{font-size:16.5px;line-height:2.05}
+@media(max-width:860px){.rev-wrap{grid-template-columns:1fr}.rev-side{grid-template-columns:1fr}}
+@media(max-width:640px){.rev-sum{gap:6px 14px}.rev-sum .dot{display:none}}
+.rev-foot{margin-top:18px;font-size:13.5px;color:var(--muted);max-width:70ch}
+.rev-foot a{border-bottom:1px solid var(--gold);font-weight:600;color:var(--navy)}
 </style>
 <script type="application/ld+json">
 {
@@ -517,6 +536,7 @@ h2{font-size:23px;margin-bottom:10px}
       <a href="#diagnosis">جلسة التشخيص</a>
       <a href="#pricing">الأسعار</a>
       <a href="#work">الشغل</a>
+      <a href="#reviews">التقييمات</a>
       <a href='/case-branches.html'>دراسة حالة</a>
       <a href="#contact">تواصل</a>
     </nav>
@@ -946,27 +966,41 @@ h2{font-size:23px;margin-bottom:10px}
 
 <section id="reviews" style="background:#FBF8F2">
   <div class="wrap">
-    <span class="eyebrow">آراء العملاء</span>
-    <h2>تقييمات حقيقية بمصدرها</h2>
-    <p class="lead">مراجعات منشورة علنًا ويمكن التحقق منها مباشرة — بلا نسب نجاح ولا وعود.</p>
-    <div class="rev-grid">
-      <article class="rev">
-        <div class="stars" role="img" aria-label="خمس نجوم">★★★★★</div>
-        <q>تجربة ممتازة واحترافية عالية مع أستاذ مصطفى عبده. ساعدني بشكل كبير في ضبط وتهيئة الملف التجاري لمكتبي على خرائط جوجل، واختيار الفئات الصحيحة وتوضيح الخدمات القانونية بشكل دقيق. شخص خبير ومتابع جيد، وأنصح أي نشاط أو مكتب مهني بالتعامل معه لتحسين ظهوره الرقمي.</q>
-        <div class="who-rev"><span class="avatar">ح</span><span><b>الأستاذ حسام رفعت المحامي</b><span>مراجعة منشورة على ملف جوجل التجاري</span></span></div>
-      </article>
-      <article class="rev">
-        <div class="stars" role="img" aria-label="خمس نجوم">★★★★★</div>
-        <q>تقييم خمس نجوم كامل على ملف جوجل التجاري (بدون نص مكتوب).</q>
-        <div class="who-rev"><span class="avatar">م</span><span><b>محمود الحصري</b><span>مراجعة منشورة على ملف جوجل التجاري</span></span></div>
-      </article>
-      <article class="rev">
-        <div class="stars" role="img" aria-label="خمس نجوم">★★★★★</div>
-        <q>تقييم خمس نجوم من عميل مشروع مكتب الاستقدام في نجران، عن معالجة هجوم الاحتيال وإعادة تهيئة الملف.</q>
-        <div class="who-rev"><span class="avatar">م</span><span><b>تقييم على منصة مستقل</b><span>منصة عمل حر — حساب موثق الهوية</span></span></div>
-      </article>
+    <span class="eyebrow">تقييمات العملاء</span>
+    <h2>تقييمات العملاء — كل واحد بمصدره</h2>
+    <p class="lead">ثلاثة تقييمات منشورة علنًا: اثنان على ملفي في خرائط جوجل، وواحد على مستقل. كل واحد بلينك يفتح مصدره، فتقدر تقراه بنفسك قبل ما تكلّمني. مفيش هنا اقتباس مكتوب من عندي.</p>
+    <div class="rev-sum">
+      <span><b>٣</b> تقييمات</span>
+      <i class="dot" aria-hidden="true"></i>
+      <span>كلها <span class="stars" role="img" aria-label="خمس نجوم في كل تقييم">★★★★★</span></span>
+      <i class="dot" aria-hidden="true"></i>
+      <span>جوجل <b>٢</b></span>
+      <i class="dot" aria-hidden="true"></i>
+      <span>مستقل <b>١</b></span>
     </div>
-    <a class="rev-link" href="https://www.google.com/maps?cid=18373015094112460715" target="_blank" rel="noopener">تحقق من المراجعات على خرائط جوجل مباشرة ←</a>
+    <div class="rev-wrap">
+      <article class="rev rev-feat">
+        <div class="rev-head"><span class="stars" role="img" aria-label="خمس نجوم من خمس">★★★★★</span><span class="src-badge">جوجل</span></div>
+        <q>تجربة ممتازة واحترافية عالية مع أستاذ مصطفى عبده. ساعدني بشكل كبير في ضبط وتهيئة الملف التجاري لمكتبي على خرائط جوجل، واختيار الفئات الصحيحة وتوضيح الخدمات القانونية بشكل دقيق. شخص خبير ومتابع جيد، وأنصح أي نشاط أو مكتب مهني بالتعامل معه لتحسين ظهوره الرقمي.</q>
+        <div class="who-rev"><span class="avatar">ح</span><span><b>الأستاذ حسام رفعت المحامي</b><span>تقييم على ملفي في خرائط جوجل</span></span></div>
+        <a class="rev-src" href="https://www.google.com/maps?cid=18373015094112460715" target="_blank" rel="noopener">افتح التقييم على خرائط جوجل ←</a>
+      </article>
+      <div class="rev-side">
+        <article class="rev">
+          <div class="rev-head"><span class="stars" role="img" aria-label="خمس نجوم من خمس">★★★★★</span><span class="src-badge">جوجل</span></div>
+          <p class="rev-note">تقييم ٥ نجوم من غير نص مكتوب، منشور على ملفي في خرائط جوجل.</p>
+          <div class="who-rev"><span class="avatar">م</span><span><b>محمود الحصري</b><span>تقييم على ملفي في خرائط جوجل</span></span></div>
+          <a class="rev-src" href="https://www.google.com/maps?cid=18373015094112460715" target="_blank" rel="noopener">افتح التقييم على خرائط جوجل ←</a>
+        </article>
+        <article class="rev">
+          <div class="rev-head"><span class="stars" role="img" aria-label="خمس نجوم من خمس">★★★★★</span><span class="src-badge">مستقل</span></div>
+          <p class="rev-note">تقييم ٥ نجوم على مشروع مكتب الاستقدام في نجران — معالجة هجوم الاحتيال وإعادة تهيئة الملف.</p>
+          <div class="who-rev"><span class="avatar">م</span><span><b>عميل مشروع مكتب الاستقدام</b><span>تقييم على منصة مستقل</span></span></div>
+          <a class="rev-src" href="https://mostaql.com/u/alyaseen10" target="_blank" rel="noopener">افتح الملف على مستقل ←</a>
+        </article>
+      </div>
+    </div>
+    <p class="rev-foot">التقييمات المنشورة على جوجل تقدر تفتحها كلها من <a href="https://www.google.com/maps?cid=18373015094112460715" target="_blank" rel="noopener">ملفي على خرائط جوجل</a>، وتقييم مستقل من <a href="https://mostaql.com/u/alyaseen10" target="_blank" rel="noopener">ملفي على المنصة</a>. مفيش هنا ملخص من صياغتي ولا نسبة نجاح.</p>
   </div>
 </section>
 
