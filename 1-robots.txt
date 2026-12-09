@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://apdom8190-code.github.io/sitemap.xml
