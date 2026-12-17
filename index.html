@@ -350,6 +350,50 @@ h2{font-size:23px;margin-bottom:10px}
 @media(max-width:640px){.foot-social .socials{max-width:258px}}
 
 @media(min-width:1000px){#reviews .rev-side{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* ---------- question pages ---------- */
+.q-wrap{width:min(820px,92vw);margin-inline:auto;padding:38px 0 64px}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted);margin-bottom:20px}
+.crumbs a{color:var(--gold-text);border-bottom:1px solid var(--gold-l)}
+.q-h1{font-size:clamp(23px,4.2vw,33px);margin:0 0 14px;line-height:1.5}
+.q-lead{font-size:17.5px;color:var(--body);margin:0}
+.q-quick{background:var(--paper);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:14px;padding:18px 20px;margin:24px 0 0}
+.q-quick b{display:block;font-size:12.5px;letter-spacing:.8px;color:var(--gold-text);margin-bottom:7px}
+.q-quick p{margin:0;font-size:16.5px;color:var(--ink)}
+.q-art h2{font-size:21px;margin:36px 0 12px}
+.q-steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.q-steps li{counter-increment:s;position:relative;padding-inline-start:40px;margin-bottom:14px;font-size:16.5px}
+.q-steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:4px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:13.5px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.q-src{margin:0 0 18px;padding:0}
+.q-quote{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:15px 17px;font-size:15px;line-height:1.75;color:#24314a;margin:0 0 8px}
+.q-gloss{font-size:15.5px;color:var(--body);margin:0 0 8px}
+.q-srclink{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--gold-text);border-bottom:1px solid var(--gold-l);margin-bottom:16px}
+.q-pit{list-style:none;margin:0;padding:0}
+.q-pit li{position:relative;padding-inline-start:26px;margin-bottom:10px;font-size:16.5px}
+.q-pit li::before{content:"\00D7";position:absolute;inset-inline-start:2px;top:0;color:#A5342A;font-weight:700}
+.q-cta{background:var(--navy);color:#E8EDF5;border-radius:16px;padding:26px 22px;margin:38px 0 0}
+.q-cta h2{color:#fff;margin:0 0 8px;font-size:19px}
+.q-cta p{color:#C6D1E3;margin:0 0 16px;font-size:15.5px}
+.q-cta a{display:inline-block;background:var(--gold);color:var(--navy);font-weight:600;padding:12px 22px;border-radius:999px;font-size:15px}
+.q-cta a:hover{background:var(--gold-l)}
+.q-rel{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.q-rel a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15.5px;color:var(--ink)}
+.q-rel a:hover{border-color:var(--gold)}
+.q-note{font-size:14px;color:var(--muted);margin-top:28px;border-top:1px solid var(--line-soft);padding-top:16px}
+.q-hub-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.q-hub-list a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.q-hub-list a:hover{border-color:var(--gold);box-shadow:var(--shadow)}
+.q-hub-list b{display:block;color:var(--ink);font-size:16.5px;margin-bottom:4px}
+.q-hub-list span{display:block;font-size:14.5px;color:var(--muted)}
+.q-group{font-size:13px;font-weight:600;letter-spacing:1px;color:var(--gold-text);margin:30px 0 12px}
+.res-grid{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+@media(max-width:760px){.res-grid{grid-template-columns:1fr}}
+.res-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}
+.res-card:hover{border-color:var(--gold);box-shadow:var(--shadow)}
+.res-card b{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}
+.res-card span{display:block;font-size:14.5px;color:var(--muted)}
+.faq-more{margin-top:20px;font-size:15px}
+.faq-more a{color:var(--gold-text);border-bottom:1px solid var(--gold-l)}
+
 </style>
 <script type="application/ld+json">
 {
@@ -952,6 +996,7 @@ h2{font-size:23px;margin-bottom:10px}
       <summary>إمتى طريقة شغلي ما تناسبكش؟</summary>
       <p>طريقة شغلي مش مناسبة لو المطلوب ضمان حذف أو مركز أول، أو وعود بعدد مكالمات قبل القياس. لو المطلوب شغل موثّق يوضح إيه اللي اتعمل وإيه اللي مستني، فده اللي بقدمه.</p>
     </details>
+    <p class="faq-more">فيه ١٨ سؤال بإجابات مفصّلة وكل واحد بلينك صفحة جوجل الرسمية: <a href="/questions/">صفحات الأسئلة</a> — والسياسات كاملة في <a href="/policies/">مكتبة سياسات جوجل</a>.</p>
   </div>
 </section>
 
@@ -1065,6 +1110,24 @@ h2{font-size:23px;margin-bottom:10px}
         <a class="btn btn-ghost" href="https://wa.me/201034670855?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%D8%8C%20%D8%A3%D9%88%D8%AF%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D8%AD%D8%A7%D9%84%D8%A9%20%D9%86%D8%B4%D8%A7%D8%B7%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%AE%D8%B1%D8%A7%D8%A6%D8%B7%20%D8%AC%D9%88%D8%AC%D9%84" target="_blank" rel="noopener">فتح محادثة واتساب مباشرة</a>
         <p style="margin:18px 0 0;font-size:13px">أو تعاقد معي عبر منصة <a href="https://mostaql.com/u/alyaseen10" target="_blank" rel="noopener" style="color:var(--gold-l);border-bottom:1px solid rgba(201,162,39,.5)">مستقل</a> ←<br>جلسة التشخيص مجانية. أي تنفيذ بنحدد نطاقه وسعره قبل ما نبدأ.</p>
       </div>
+    </div>
+  </div>
+</section>
+<!-- 13) RESOURCES -->
+<section id="resources" style="background:#FBF8F2;border-top:1px solid rgba(18,35,63,.08)">
+  <div class="wrap">
+    <span class="eyebrow">مراجع مجانية</span>
+    <h2>اقرا قبل ما تسأل</h2>
+    <p class="lead">حاجتين مبنيين على كلام جوجل نفسه، ومن غير أي مقابل.</p>
+    <div class="res-grid">
+      <a class="res-card" href="/questions/">
+        <b>أسئلة عن ملف جوجل بيزنس — ١٨ سؤال</b>
+        <span>التوثيق، التعليق والطعون، الملكية، التقييمات، والظهور. كل جواب بخطوات ولينك صفحة جوجل الرسمية.</span>
+      </a>
+      <a class="res-card" href="/policies/">
+        <b>مكتبة سياسات جوجل — ٣٠١ نقطة</b>
+        <span>كل نص إنجليزي منقول حرفيًا من صفحات دعم جوجل، مقسّم على ٩ أقسام، وكل نقطة بلينك مصدرها.</span>
+      </a>
     </div>
   </div>
 </section>
